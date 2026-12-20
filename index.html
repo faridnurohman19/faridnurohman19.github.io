@@ -24,34 +24,32 @@ header.sticky{top:0;z-index:1000}
 .mobile-menu.open{max-height:500px;opacity:1}
 #menu-icon{transition:transform .3s ease}
 #menu-btn.active #menu-icon{transform:rotate(90deg)}
-.nav-link{transition:color .15s ease}
-.nav-link:hover{color:#87521C}
-.nav-link.nav-active{color:#87521C;font-weight:600}
-.nav-link.nav-active::after{content:"";display:block;height:2px;margin-top:2px;border-radius:2px;background:#87521C}
-.nav-link.nav-active.block::after{display:none}
+.nav-link{color:#7a5a36;background:rgba(255,255,255,.62);transition:background-color .15s ease,color .15s ease,box-shadow .15s ease}
+.nav-link:hover{background:#fff;color:#87521C}
+.nav-link.nav-active{background:#87521C;color:#fff;font-weight:600;box-shadow:0 4px 12px -6px rgba(135,82,28,.8)}
 [data-project]{scroll-margin-top:96px}
 .project-flash{box-shadow:0 0 0 3px rgba(135,82,28,.45);transition:box-shadow .4s ease}
 </style>
 </head>
 <body class="bg-white text-black">
 
-<header class="bg-[#FBEBE1] sticky top-0 z-50">
+<header class="bg-[#FBEBE1] sticky top-0 z-50 border-b border-white/70 shadow-[0_6px_18px_-10px_rgba(135,82,28,.45)]">
   <div class="container mx-auto px-4 py-4 flex items-center justify-between gap-4">
     <a href="#/about" class="shrink-0"><span class="text-lg md:text-xl font-bold web-title tracking-wide">Muhammad Farid Nurohman</span></a>
-    <nav class="hidden md:flex items-center gap-6 text-[15px]" aria-label="Main navigation">
-      <a class="nav-link text-gray-600" href="#/about">About</a>
-      <a class="nav-link text-gray-600" href="#/resume">Resume</a>
-      <a class="nav-link text-gray-600" href="#/projects">Projects</a>
-      <a class="nav-link text-gray-600" href="#/contact">Contact</a>
+    <nav class="hidden md:flex items-center gap-1.5 text-[15px]" aria-label="Main navigation">
+      <a class="nav-link px-4 py-1.5 rounded-full font-medium" href="#/about">About</a>
+      <a class="nav-link px-4 py-1.5 rounded-full font-medium" href="#/resume">Resume</a>
+      <a class="nav-link px-4 py-1.5 rounded-full font-medium" href="#/projects">Projects</a>
+      <a class="nav-link px-4 py-1.5 rounded-full font-medium" href="#/contact">Contact</a>
     </nav>
     <button id="menu-btn" class="md:hidden text-2xl text-[#87521C]" aria-label="Toggle menu" aria-expanded="false"><i id="menu-icon" class="fas fa-bars"></i></button>
   </div>
   <nav id="mobile-menu" class="mobile-menu md:hidden border-t border-white/60" aria-label="Mobile navigation">
     <ul class="flex flex-col p-4 gap-1 text-[15px]">
-      <li><a class="nav-link block px-3 py-2 rounded-xl text-gray-600 hover:bg-white/70" href="#/about">About</a></li>
-      <li><a class="nav-link block px-3 py-2 rounded-xl text-gray-600 hover:bg-white/70" href="#/resume">Resume</a></li>
-      <li><a class="nav-link block px-3 py-2 rounded-xl text-gray-600 hover:bg-white/70" href="#/projects">Projects</a></li>
-      <li><a class="nav-link block px-3 py-2 rounded-xl text-gray-600 hover:bg-white/70" href="#/contact">Contact</a></li>
+      <li><a class="nav-link block px-4 py-2 rounded-xl" href="#/about">About</a></li>
+      <li><a class="nav-link block px-4 py-2 rounded-xl" href="#/resume">Resume</a></li>
+      <li><a class="nav-link block px-4 py-2 rounded-xl" href="#/projects">Projects</a></li>
+      <li><a class="nav-link block px-4 py-2 rounded-xl" href="#/contact">Contact</a></li>
     </ul>
   </nav>
 </header>
@@ -308,6 +306,17 @@ header.sticky{top:0;z-index:1000}
         <p>GitHub: <a href="https://github.com/faridnurohman19" target="_blank" class="text-[#2563eb] hover:underline">github.com/faridnurohman19</a></p>
       </div>
     </section>
+
+    <!-- SECTION SWITCHER (same for every section) -->
+    <nav class="mt-8 pt-6 border-t border-white/60 flex flex-wrap items-center justify-between gap-3" aria-label="Section navigation">
+      <span class="text-[10px] font-bold tracking-widest text-[#87521C]/60 uppercase">Jump to</span>
+      <div class="flex flex-wrap gap-2 text-sm font-medium">
+        <a class="nav-link px-4 py-2 rounded-full" href="#/about">About</a>
+        <a class="nav-link px-4 py-2 rounded-full" href="#/resume">Resume</a>
+        <a class="nav-link px-4 py-2 rounded-full" href="#/projects">Projects</a>
+        <a class="nav-link px-4 py-2 rounded-full" href="#/contact">Contact</a>
+      </div>
+    </nav>
   </div>
 
   <footer class="footer text-center text-xs mt-6">
