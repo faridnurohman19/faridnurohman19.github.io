@@ -233,59 +233,56 @@ header.sticky{top:0;z-index:1000}
       <!-- PROJECTS -->
       <div id="sec-projects" class="hidden">
         <h2 class="text-2xl font-bold web-title mb-2">PROJECTS</h2><hr class="mb-6 border-white/60">
-
-        <article class="bg-white/70 rounded-2xl overflow-hidden border border-[#FBEBE1] mb-6">
-          <div class="grid md:grid-cols-2">
-            <a href="https://github.com/faridnurohman19/invoice-pdf-extractor" target="_blank" class="bg-[#FBEBE1] p-3 flex items-center" aria-label="Invoice PDF Extractor on GitHub">
-              <img src="assets/invoice-pdf-extractor.png" alt="Invoice PDF Extractor — Streamlit app extracting a fictional demo invoice" class="rounded-xl w-full h-auto shadow-sm">
-            </a>
-            <div class="p-5 flex flex-col">
-              <span class="text-[10px] font-bold tracking-widest text-[#87521C] mb-1">FEATURED · OPS AUTOMATION</span>
-              <h4 class="font-bold text-lg leading-snug">Invoice PDF Extractor</h4>
-              <p class="text-sm web-text mt-2">Publisher invoice PDFs → clean XLSX/CSV in milliseconds. Offline text-layer parsing with per-layout regex — no OCR, no manual retyping.</p>
-              <ul class="text-[13px] web-text mt-3 space-y-1 list-disc list-inside">
-                <li>Streamlit app: upload → totals → XLSX/CSV, ISBN kept as text</li>
-                <li>6 publisher layouts + synthetic demo invoices anyone can try</li>
-                <li>pytest suite + GitHub Actions CI (green)</li>
-              </ul>
-              <div class="flex flex-wrap gap-1.5 mt-3">
-                <span class="text-[11px] px-2 py-0.5 rounded-full bg-[#FBEBE1] text-[#87521C]">Python</span>
-                <span class="text-[11px] px-2 py-0.5 rounded-full bg-[#FBEBE1] text-[#87521C]">Streamlit</span>
-                <span class="text-[11px] px-2 py-0.5 rounded-full bg-[#FBEBE1] text-[#87521C]">pypdf</span>
-                <span class="text-[11px] px-2 py-0.5 rounded-full bg-[#FBEBE1] text-[#87521C]">pandas</span>
-                <span class="text-[11px] px-2 py-0.5 rounded-full bg-[#FBEBE1] text-[#87521C]">openpyxl</span>
-                <span class="text-[11px] px-2 py-0.5 rounded-full bg-[#FBEBE1] text-[#87521C]">Regex</span>
-                <span class="text-[11px] px-2 py-0.5 rounded-full bg-[#FBEBE1] text-[#87521C]">GitHub Actions</span>
-              </div>
-              <dl class="grid grid-cols-3 gap-2 mt-4 text-center">
-                <div class="bg-white rounded-xl py-2"><dt class="text-[10px] uppercase tracking-wide text-[#87521C]/70">Formats</dt><dd class="font-bold text-sm">6</dd></div>
-                <div class="bg-white rounded-xl py-2"><dt class="text-[10px] uppercase tracking-wide text-[#87521C]/70">Demo speed</dt><dd class="font-bold text-sm">~12 ms</dd></div>
-                <div class="bg-white rounded-xl py-2"><dt class="text-[10px] uppercase tracking-wide text-[#87521C]/70">Tests</dt><dd class="font-bold text-sm">3/3</dd></div>
-              </dl>
-              <div class="flex flex-wrap gap-4 mt-auto pt-4 text-xs">
-                <a href="https://github.com/faridnurohman19/invoice-pdf-extractor" target="_blank" class="text-[#2563eb] font-medium hover:underline">View on GitHub →</a>
-                <a href="https://github.com/faridnurohman19/invoice-pdf-extractor#readme" target="_blank" class="text-[#2563eb] font-medium hover:underline">Case study →</a>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <h3 class="font-bold text-sm web-title mb-3">More projects</h3>
         <div class="grid gap-4">
+
           <article class="bg-white/70 rounded-2xl overflow-hidden border border-[#FBEBE1] hover:bg-white transition">
             <div class="grid md:grid-cols-2">
-              <a href="https://github.com/faridnurohman19/VBA" target="_blank" class="bg-[#FBEBE1] p-3 flex items-center" aria-label="Excel VBA Macros for Ops on GitHub">
-                <img src="assets/vba-macros.png" alt="Excel VBA Macros for Ops — B2B PO Automation, Stock Balance, Order Not Flow" class="rounded-xl w-full h-auto shadow-sm">
+              <a href="https://github.com/faridnurohman19/invoice-pdf-extractor" target="_blank" class="bg-[#FBEBE1] p-4 flex items-center justify-center" aria-label="Invoice PDF Extractor on GitHub">
+                <img src="assets/invoice-pdf-extractor.png" alt="Invoice PDF Extractor — Streamlit app extracting a fictional demo invoice" class="rounded-xl w-full h-auto max-h-[320px] object-contain shadow-sm">
               </a>
-              <div class="p-5 flex flex-col">
+              <div class="p-5 flex flex-col justify-center">
+                <span class="text-[10px] font-bold tracking-widest text-[#87521C] mb-1">FEATURED · OPS AUTOMATION</span>
+                <h4 class="font-bold text-lg leading-snug">Invoice PDF Extractor</h4>
+                <div class="text-[13.5px] leading-relaxed mt-2 space-y-1.5">
+                  <p><span class="font-semibold text-[#87521C]">Issue</span> <span class="web-text">— publisher invoices arrive as PDF only, so reconciling qty &amp; price means retyping every line, and Excel turns 13-digit ISBNs into scientific notation.</span></p>
+                  <p><span class="font-semibold text-[#87521C]">Solution</span> <span class="web-text">— a Streamlit app with per-layout regex extractors reads text-layer PDFs offline, returns one clean table and exports styled XLSX/CSV in ~12 ms per invoice.</span></p>
+                </div>
+                <div class="flex flex-wrap gap-1.5 mt-3">
+                  <span class="text-[11px] px-2 py-0.5 rounded-full bg-[#FBEBE1] text-[#87521C]">Python</span>
+                  <span class="text-[11px] px-2 py-0.5 rounded-full bg-[#FBEBE1] text-[#87521C]">Streamlit</span>
+                  <span class="text-[11px] px-2 py-0.5 rounded-full bg-[#FBEBE1] text-[#87521C]">pypdf</span>
+                  <span class="text-[11px] px-2 py-0.5 rounded-full bg-[#FBEBE1] text-[#87521C]">pandas</span>
+                  <span class="text-[11px] px-2 py-0.5 rounded-full bg-[#FBEBE1] text-[#87521C]">openpyxl</span>
+                  <span class="text-[11px] px-2 py-0.5 rounded-full bg-[#FBEBE1] text-[#87521C]">Regex</span>
+                  <span class="text-[11px] px-2 py-0.5 rounded-full bg-[#FBEBE1] text-[#87521C]">GitHub Actions</span>
+                </div>
+                <div class="flex flex-wrap items-center justify-between gap-3 mt-4 pt-3 border-t border-[#FBEBE1]">
+                  <dl class="flex items-center gap-4">
+                    <div><dt class="text-[10px] uppercase tracking-wide text-[#87521C]/70 leading-none">Formats</dt><dd class="font-bold text-sm">6</dd></div>
+                    <div><dt class="text-[10px] uppercase tracking-wide text-[#87521C]/70 leading-none">Demo speed</dt><dd class="font-bold text-sm">~12 ms</dd></div>
+                    <div><dt class="text-[10px] uppercase tracking-wide text-[#87521C]/70 leading-none">Tests</dt><dd class="font-bold text-sm">3/3</dd></div>
+                  </dl>
+                  <div class="flex gap-4 text-xs">
+                    <a href="https://github.com/faridnurohman19/invoice-pdf-extractor" target="_blank" class="text-[#2563eb] font-medium hover:underline">View on GitHub →</a>
+                    <a href="https://github.com/faridnurohman19/invoice-pdf-extractor#readme" target="_blank" class="text-[#2563eb] font-medium hover:underline">Case study →</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="bg-white/70 rounded-2xl overflow-hidden border border-[#FBEBE1] hover:bg-white transition">
+            <div class="grid md:grid-cols-2">
+              <a href="https://github.com/faridnurohman19/VBA" target="_blank" class="bg-[#FBEBE1] p-4 flex items-center justify-center" aria-label="Excel VBA Macros for Ops on GitHub">
+                <img src="assets/vba-macros.png" alt="Excel VBA Macros for Ops — B2B PO Automation, Stock Balance, Order Not Flow" class="rounded-xl w-full h-auto max-h-[320px] object-contain shadow-sm">
+              </a>
+              <div class="p-5 flex flex-col justify-center">
                 <span class="text-[10px] font-bold tracking-widest text-[#87521C] mb-1">EXCEL VBA · OPS AUTOMATION</span>
                 <h4 class="font-bold text-lg leading-snug">Excel VBA Macros for Ops</h4>
-                <p class="text-sm web-text mt-2">Three daily Lazada Logistics chores turned into one-click Excel macros — B2B PO splitting, OMS↔WMS stock balance, and order-not-flow checks.</p>
-                <ul class="text-[13px] web-text mt-3 space-y-1 list-disc list-inside">
-                  <li>B2B PO list → one .xlsx per PO, SKU/qty/CBM looked up</li>
-                  <li>Stock gaps split into Outbound / Inbound lists</li>
-                  <li>OMS vs WMS order match — pivot + VLOOKUP</li>
-                </ul>
+                <div class="text-[13.5px] leading-relaxed mt-2 space-y-1.5">
+                  <p><span class="font-semibold text-[#87521C]">Issue</span> <span class="web-text">— three daily Lazada Logistics chores (splitting B2B PO lists per store, reconciling OMS↔WMS stock gaps, finding orders stuck in OMS) ran on manual copy-paste, taking hours and inviting errors.</span></p>
+                  <p><span class="font-semibold text-[#87521C]">Solution</span> <span class="web-text">— three one-click Excel VBA macros: import raw exports, fill helpers &amp; pivots, then write ready-to-send files — cutting BAU lead times 30–50%.</span></p>
+                </div>
                 <div class="flex flex-wrap gap-1.5 mt-3">
                   <span class="text-[11px] px-2 py-0.5 rounded-full bg-[#FBEBE1] text-[#87521C]">Excel VBA</span>
                   <span class="text-[11px] px-2 py-0.5 rounded-full bg-[#FBEBE1] text-[#87521C]">PivotTables</span>
@@ -293,22 +290,20 @@ header.sticky{top:0;z-index:1000}
                   <span class="text-[11px] px-2 py-0.5 rounded-full bg-[#FBEBE1] text-[#87521C]">AutoFilter</span>
                   <span class="text-[11px] px-2 py-0.5 rounded-full bg-[#FBEBE1] text-[#87521C]">Dictionary</span>
                 </div>
-                <dl class="grid grid-cols-3 gap-2 mt-4 text-center">
-                  <div class="bg-white rounded-xl py-2"><dt class="text-[10px] uppercase tracking-wide text-[#87521C]/70">Tools</dt><dd class="font-bold text-sm">3</dd></div>
-                  <div class="bg-white rounded-xl py-2"><dt class="text-[10px] uppercase tracking-wide text-[#87521C]/70">Faster BAU</dt><dd class="font-bold text-sm">30–50%</dd></div>
-                  <div class="bg-white rounded-xl py-2"><dt class="text-[10px] uppercase tracking-wide text-[#87521C]/70">Runs</dt><dd class="font-bold text-sm">1 click</dd></div>
-                </dl>
-                <div class="flex flex-wrap gap-4 mt-auto pt-4 text-xs">
-                  <a href="https://github.com/faridnurohman19/VBA" target="_blank" class="text-[#2563eb] font-medium hover:underline">View on GitHub →</a>
-                  <a href="https://github.com/faridnurohman19/VBA#readme" target="_blank" class="text-[#2563eb] font-medium hover:underline">Docs & issues →</a>
+                <div class="flex flex-wrap items-center justify-between gap-3 mt-4 pt-3 border-t border-[#FBEBE1]">
+                  <dl class="flex items-center gap-4">
+                    <div><dt class="text-[10px] uppercase tracking-wide text-[#87521C]/70 leading-none">Tools</dt><dd class="font-bold text-sm">3</dd></div>
+                    <div><dt class="text-[10px] uppercase tracking-wide text-[#87521C]/70 leading-none">Faster BAU</dt><dd class="font-bold text-sm">30–50%</dd></div>
+                    <div><dt class="text-[10px] uppercase tracking-wide text-[#87521C]/70 leading-none">Runs</dt><dd class="font-bold text-sm">1 click</dd></div>
+                  </dl>
+                  <div class="flex gap-4 text-xs">
+                    <a href="https://github.com/faridnurohman19/VBA" target="_blank" class="text-[#2563eb] font-medium hover:underline">View on GitHub →</a>
+                    <a href="https://github.com/faridnurohman19/VBA#readme" target="_blank" class="text-[#2563eb] font-medium hover:underline">Docs & issues →</a>
+                  </div>
                 </div>
               </div>
             </div>
           </article>
-          <div class="bg-white/70 rounded-2xl p-5">
-            <h4 class="font-bold text-sm">PPP Outbound & Shipment Detail Automation</h4>
-            <p class="text-sm web-text mt-1">Fill XLSX + draft email dari template EML — auto PO formatting & recipient handling.</p>
-          </div>
         </div>
       </div>
 
